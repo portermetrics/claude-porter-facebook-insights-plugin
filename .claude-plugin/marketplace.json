@@ -22,7 +22,8 @@
         "social-media-analytics"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-facebook-insights-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-facebook-insights-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
