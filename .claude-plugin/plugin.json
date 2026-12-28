@@ -1,0 +1,29 @@
+{
+  "name": "porter-facebook-insights",
+  "displayName": "Facebook Insights by Porter Metrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Proprietary",
+  "description": "Use Facebook Insights to rank organic Facebook Page posts by reach and engagement. Compare post formats without mixing in paid campaign results.",
+  "author": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com",
+    "email": "support@portermetrics.com"
+  },
+  "homepage": "https://mcp.portermetrics.com/install",
+  "repository": "https://github.com/portermetrics/claude-porter-facebook-insights-plugin",
+  "keywords": [
+    "facebook-insights",
+    "facebook-pages",
+    "organic-social",
+    "engagement",
+    "facebook",
+    "social-media-analytics",
+    "reach",
+    "page-insights"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
+}
