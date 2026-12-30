@@ -10,7 +10,7 @@
       "name": "porter-facebook-insights",
       "displayName": "Facebook Insights by Porter Metrics",
       "source": "./",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "description": "Use Facebook Insights to rank organic Facebook Page posts by reach and engagement. Compare post formats without mixing in paid campaign results.",
       "category": "marketing",
       "tags": [
